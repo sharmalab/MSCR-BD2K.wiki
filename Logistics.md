@@ -4,7 +4,7 @@
 
 ## Instructor
 
-* [Ashish Sharma](https://sharmalab.info)
+* [Ashish Sharma](http://sharmalab.info)
 * [Mark Braunstein](https://www.cc.gatech.edu/people/mark-braunstein)
 * Office hours: by appointment
 
