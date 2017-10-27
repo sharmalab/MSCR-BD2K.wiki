@@ -1,3 +1,4 @@
+# MSCR 598-1 Big Data to Knowledge in Clinical and Translational Research
 * [Logistics](Logistics)
 * [Schedule](Schedule)
 
