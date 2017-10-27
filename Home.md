@@ -1,4 +1,4 @@
-* [Course Logistics](Course Logistics)
+* [Logistics](Logistics)
 * [Schedule](Schedule)
 
 ## Background
