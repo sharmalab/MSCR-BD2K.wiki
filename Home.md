@@ -1,5 +1,5 @@
-* [Syllabus](Syllabus).
-* [Schedule](Schedule).
+* [Course Logistics](Course Logistics)
+* [Schedule](Schedule)
 
 ## Background
 In 2012, the NIH began the trans-institute Big Data to Knowledge (BD2K) initiative, recognizing the exponential growth of data, its potential tremendous value to human health and the importance of promoting parallel growth of data acquisition, storage and analytic infrastructure and processing capacity within the human health research domain (1, 3).  The BD2K initiative is guided by the following mission statement:
